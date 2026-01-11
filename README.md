@@ -1,4 +1,4 @@
-﻿#  Cursor Glow Effect
+﻿# ✨ Cursor Glow Effect
 
 <div align="center">
 
@@ -10,28 +10,28 @@
 
 Um efeito interativo moderno de brilho que acompanha o cursor do mouse, criando uma experiência visual imersiva e premium.
 
-[ Ver Demo](#-como-usar)  [ Documentação](#-sobre-o-projeto)  [ Contato](#-desenvolvedor)
+[🎮 Ver Demo](https://guielihan.github.io/cursor-spotlight/) • [📖 Documentação](#-sobre-o-projeto) • [💬 Contato](#-desenvolvedor)
 
 </div>
 
 ---
 
-##  Sobre o Projeto
+## 📋 Sobre o Projeto
 
 Este projeto apresenta um **efeito de brilho (glow effect)** que segue o movimento do cursor através da tela. O design minimalista com fundo preto e efeitos de luz vibrantes cria uma atmosfera moderna e envolvente.
 
-###  Características Principais
+### ✨ Características Principais
 
--  **Efeito de brilho colorido** seguindo o cursor em tempo real
--  **Gradiente radial** com cores vibrantes (roxo, violeta e rosa)
--  **Animações suaves** com transições fluidas
--  **Ícone do Discord animado** no centro da página
--  **Performance otimizada** com CSS puro e JavaScript vanilla
--  **Totalmente responsivo** e adaptável
+- 🎨 **Efeito de brilho colorido** seguindo o cursor em tempo real
+- 🌈 **Gradiente radial** com cores vibrantes (roxo, violeta e rosa)
+- 💫 **Animações suaves** com transições fluidas
+- 🎭 **Ícone do Discord animado** no centro da página
+- ⚡ **Performance otimizada** com CSS puro e JavaScript vanilla
+- 📱 **Totalmente responsivo** e adaptável
 
 ---
 
-##  Tecnologias Utilizadas
+## 🚀 Tecnologias Utilizadas
 
 Este projeto foi desenvolvido com tecnologias web fundamentais:
 
@@ -41,54 +41,55 @@ Este projeto foi desenvolvido com tecnologias web fundamentais:
 
 ### Recursos CSS Avançados
 
-- \
-adial-gradient\ para o efeito de brilho
-- \ilter: blur()\ para suavização
-- \mix-blend-mode: screen\ para combinação de cores
-- \@keyframes\ para animações personalizadas
-- \	ransform\ e \	ransition\ para movimentos suaves
+- `radial-gradient` para o efeito de brilho
+- `filter: blur()` para suavização
+- `mix-blend-mode: screen` para combinação de cores
+- `@keyframes` para animações personalizadas
+- `transform` e `transition` para movimentos suaves
 
 ---
 
-##  Como Usar
+## 💻 Como Usar
 
 ### Instalação Local
 
 1. **Clone ou baixe este repositório**
 
-\\\ash
-git clone [URL-DO-SEU-REPOSITORIO]
-\\\
+```bash
+git clone https://github.com/Guielihan/cursor-spotlight.git
+```
 
 2. **Navegue até a pasta do projeto**
 
-\\\ash
-cd brilho-acompanha-o-mouse
-\\\
+```bash
+cd cursor-spotlight
+```
 
-3. **Abra o arquivo \index.html\ no navegador**
+3. **Abra o arquivo `index.html` no navegador**
 
-   - Dê um duplo clique no arquivo \index.html\, ou
+   - Dê um duplo clique no arquivo `index.html`, ou
    - Arraste o arquivo para o navegador, ou
    - Use um servidor local (Live Server, etc.)
 
-###  Como Adicionar Este Efeito ao Seu Site
+---
+
+## 🎯 Como Adicionar Este Efeito ao Seu Site
 
 Quer adicionar esse efeito de cursor brilhante ao seu próprio projeto? É simples!
 
-#### Passo 1: Adicione o HTML
+### Passo 1: Adicione o HTML
 
-No seu arquivo HTML, adicione este elemento dentro do \<body>\:
+No seu arquivo HTML, adicione este elemento dentro do `<body>`:
 
-\\\html
+```html
 <div class="cursor-glow"></div>
-\\\
+```
 
-#### Passo 2: Adicione o CSS
+### Passo 2: Adicione o CSS
 
 Copie este código para o seu arquivo CSS:
 
-\\\css
+```css
 .cursor-glow {
     position: fixed;
     width: 300px;
@@ -113,46 +114,45 @@ Copie este código para o seu arquivo CSS:
 body:hover .cursor-glow {
     opacity: 1;
 }
-\\\
+```
 
-#### Passo 3: Adicione o JavaScript
+### Passo 3: Adicione o JavaScript
 
-Adicione este código ao final do seu arquivo JavaScript (ou antes do \</body>\):
+Adicione este código ao final do seu arquivo JavaScript (ou antes do `</body>`):
 
-\\\javascript
+```javascript
 const cursorGlow = document.querySelector('.cursor-glow');
 
 document.addEventListener('mousemove', (e) => {
     cursorGlow.style.left = e.clientX + 'px';
     cursorGlow.style.top = e.clientY + 'px';
 });
-\\\
+```
 
-**Pronto!**  O efeito de brilho agora está funcionando no seu site.
+**Pronto!** 🎉 O efeito de brilho agora está funcionando no seu site.
 
->  **Dica:** Você pode personalizar as cores no \
-adial-gradient\ e ajustar o tamanho (\width\ e \height\) para se adequar ao design do seu projeto.
-
----
-
-##  Estrutura do Projeto
-
-\\\
-brilho-acompanha-o-mouse/
-
- assets/
-    discord.svg          # Ícone do Discord
-    preview.png          # Captura de tela do projeto
-
- index.html               # Estrutura HTML principal
- style.css                # Estilos e animações
- script.js                # Lógica de interatividade
- README.md                # Documentação do projeto
-\\\
+> 💡 **Dica:** Você pode personalizar as cores no `radial-gradient` e ajustar o tamanho (`width` e `height`) para se adequar ao design do seu projeto.
 
 ---
 
-##  Capturas de Tela
+## 📁 Estrutura do Projeto
+
+```plaintext
+cursor-spotlight/
+│
+├── assets/
+│   ├── discord.svg          # Ícone do Discord
+│   └── preview.png          # Captura de tela do projeto
+│
+├── index.html               # Estrutura HTML principal
+├── style.css                # Estilos e animações
+├── script.js                # Lógica de interatividade
+└── README.md                # Documentação do projeto
+```
+
+---
+
+## 🎨 Capturas de Tela
 
 <div align="center">
 
@@ -165,18 +165,7 @@ brilho-acompanha-o-mouse/
 
 ---
 
-##  Funcionalidades
-
--  **Efeito de brilho** que segue o cursor suavemente
--  **Gradiente colorido** com cores personalizáveis
--  **Animação de flutuação** no ícone do Discord
--  **Efeito hover** interativo no ícone
--  **Design responsivo** para todos os dispositivos
--  **Performance otimizada** sem dependências externas
-
----
-
-##  Desenvolvedor
+## 👨‍💻 Desenvolvedor
 
 <div align="center">
 
@@ -190,19 +179,19 @@ Desenvolvedor Front-End apaixonado por criar experiências web interativas e vis
 
 ---
 
-**Feito com  por Guilherme Queiroz**
+**Feito com 💜 por Guilherme Queiroz**
 
 </div>
 
 ---
 
-##  Licença
+## 📝 Licença
 
 Este projeto está sob licença livre. Sinta-se à vontade para usar, modificar e distribuir.
 
 ---
 
-##  Contribuições
+## 🤝 Contribuições
 
 Contribuições, issues e sugestões são sempre bem-vindas! Sinta-se livre para abrir uma issue ou enviar um pull request.
 
@@ -210,6 +199,6 @@ Contribuições, issues e sugestões são sempre bem-vindas! Sinta-se livre para
 
 <div align="center">
 
-**Se este projeto foi útil, considere dar uma !**
+**Se este projeto foi útil, considere dar uma ⭐!**
 
 </div>
